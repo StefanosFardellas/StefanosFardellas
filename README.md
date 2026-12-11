@@ -1,5 +1,12 @@
 ### Hi, I'm Stefanos 👋
 
+[![Website](https://img.shields.io/badge/Website-stefanosfardellas.github.io-0f5c5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://stefanosfardellas.github.io/)
+[![Email](https://img.shields.io/badge/Email-sfardellas%40ac.upatras.gr-c27a1a?style=for-the-badge)](mailto:sfardellas@ac.upatras.gr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-stefanos--fardellas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stefanos-fardellas/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1360--2171-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1360-2171)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Stefanos_Fardellas-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Stefanos-Fardellas-2)
+[![Web of Science](https://img.shields.io/badge/Web_of_Science-QIT--1822--2026-5E33BF?style=for-the-badge&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/QIT-1822-2026)
+
 I'm a PhD candidate in **Energy Economics** at the [Department of Economics, University of Patras](https://www.econ.upatras.gr/), funded by a full doctoral scholarship from the **Andreas Mentzelopoulos Foundation**.
 
 I study how electricity markets behave under liberalisation and the energy transition: how volatility spreads across markets, how producers bid strategically, and what this means for market power, price formation and regulation. My background is in Electrical & Computer Engineering (power systems and electricity markets).
@@ -16,8 +23,8 @@ I study how electricity markets behave under liberalisation and the energy trans
 
 #### 🎓 Teaching
 
-Teaching Assistant, *Industrial Organization* (undergraduate), University of Patras
+Teaching Assistant, *Industrial Organization* (undergraduate), University of Patras, Spring 2026
 
-#### 📫 Contact
+#### 📰 Latest
 
-[LinkedIn](https://www.linkedin.com/in/stefanos-fardellas/) · [ORCID](https://orcid.org/0009-0004-1360-2171) · sfardellas@ac.upatras.gr
+- **Nov 2026:** Presented our meta-analysis at ENVECON 2026, Volos ([read more](https://stefanosfardellas.github.io/#news))
