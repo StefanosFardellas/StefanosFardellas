@@ -1,11 +1,21 @@
+<div align="center">
+
 ### Hi, I'm Stefanos 👋
 
-[![Website](https://img.shields.io/badge/Website-stefanosfardellas.github.io-0f5c5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://stefanosfardellas.github.io/)
-[![Email](https://img.shields.io/badge/Email-sfardellas%40ac.upatras.gr-c27a1a?style=for-the-badge)](mailto:sfardellas@ac.upatras.gr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-stefanos--fardellas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stefanos-fardellas/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1360--2171-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1360-2171)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Stefanos_Fardellas-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Stefanos-Fardellas-2)
-[![Web of Science](https://img.shields.io/badge/Web_of_Science-QIT--1822--2026-5E33BF?style=for-the-badge&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/QIT-1822-2026)
+**PhD Candidate in Energy Economics · University of Patras**<br>
+Electricity markets · Volatility spillovers · Industrial organization
+
+[![Website](https://img.shields.io/badge/Website-0f5c5c?style=flat-square)](https://stefanosfardellas.github.io/)
+[![CV](https://img.shields.io/badge/CV-0f5c5c?style=flat-square)](https://stefanosfardellas.github.io/cv.pdf)
+[![Email](https://img.shields.io/badge/Email-c27a1a?style=flat-square)](mailto:sfardellas@ac.upatras.gr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stefanos-fardellas/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1360-2171)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Stefanos-Fardellas-2)
+[![Web of Science](https://img.shields.io/badge/Web_of_Science-5E33BF?style=flat-square&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/QIT-1822-2026)
+
+</div>
+
+---
 
 I'm a PhD candidate in **Energy Economics** at the [Department of Economics, University of Patras](https://www.econ.upatras.gr/), funded by a full doctoral scholarship from the **Andreas Mentzelopoulos Foundation**.
 
